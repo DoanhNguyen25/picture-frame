@@ -1,7 +1,6 @@
-import { useRef } from "react";
-import { Paper, Text, Group } from "@mantine/core";
+import { Group, Paper, Text } from "@mantine/core";
 import { IconUpload } from "@tabler/icons-react";
-import { useTranslation } from "react-i18next";
+import { useRef } from "react";
 
 interface ImageUploadProps {
   onImageSelect: (image: string) => void;
@@ -16,7 +15,6 @@ export const ImageUpload: React.FC<ImageUploadProps> = ({
   placeholder,
   currentImage,
 }) => {
-  const { t } = useTranslation();
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const handleFileChange = (event: React.ChangeEvent<HTMLInputElement>) => {

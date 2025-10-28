@@ -1,7 +1,6 @@
+import { Button, Group, Loader, Paper, Stack, Text } from "@mantine/core";
+import { IconEraser, IconUpload } from "@tabler/icons-react";
 import { useRef, useState } from "react";
-import { Paper, Text, Button, Group, Loader, Stack } from "@mantine/core";
-import { IconUpload, IconEraser } from "@tabler/icons-react";
-import { useTranslation } from "react-i18next";
 
 interface FrameExtractorProps {
   onFrameExtracted: (frameImage: string) => void;
@@ -12,7 +11,6 @@ export const FrameExtractor: React.FC<FrameExtractorProps> = ({
   onFrameExtracted,
   currentFrame,
 }) => {
-  const { t } = useTranslation();
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [isProcessing, setIsProcessing] = useState(false);
   const [originalImage, setOriginalImage] = useState<string | null>(null);
